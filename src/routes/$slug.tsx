@@ -37,11 +37,7 @@ export const Route = createFileRoute("/$slug")({
     if (loaderData.kind === "service") {
       const { service, location } = loaderData;
       title = `${service.name} in ${location.name}, PA | 24/7 HVAC Contractor`;
-<<<<<<< HEAD
       description = `Trusted ${service.name.toLowerCase()} experts in ${location.name}, PA. NATE-certified technicians, same-day service, flat-rate pricing. Licensed & insured. Call (724) 676-8738.`;
-=======
-      description = `Trusted ${service.name.toLowerCase()} experts in ${location.name}, PA. Expert technicians, same-day service, flat-rate pricing. Licensed & insured. Call (724) 497-8681.`;
->>>>>>> f7d748cbfb4c0881ba151d8b75086995f1bd2906
       keywords = `${service.name.toLowerCase()} ${location.name} PA, HVAC contractor ${location.name}, ${service.name.toLowerCase()} near me, heating cooling ${location.name}`;
 
       structuredData = {
